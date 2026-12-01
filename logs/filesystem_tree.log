@@ -1,0 +1,20 @@
+d/d 7:	Users
++ d/d 53:	rsharma
+++ d/d 70:	Documents
++++ r/r * 88:	Q4_Payroll_Confidential.csv
++++ r/r * 91:	Client_Acquisition_DB.csv
+++ d/d 72:	AppData
++++ d/d 102:	Recent
+++++ r/r 120:	recent_usb_shortcuts.lnk.txt
+r/r 3:	CORPDISK    (Volume Label Entry)
+d/d 5:	.fseventsd
++ r/r 23:	fseventsd-uuid
++ r/r 26:	0000000000109e5e
++ r/r 29:	0000000000109e5f
+d/d 9:	SystemLogs
++ r/r 135:	file_access_audit.log
++ r/r 138:	usbstor_devices.log
+v/v 1290035:	$MBR
+v/v 1290036:	$FAT1
+v/v 1290037:	$FAT2
+V/V 1290038:	$OrphanFiles
